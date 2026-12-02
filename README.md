@@ -1,42 +1,45 @@
 <h1 align="center">Ahmad Yahea</h1>
-<h3 align="center">Software QA Engineer | API, Mobile & Test Automation</h3>
+<h3 align="center">Software QA Engineer | Test Automation (Playwright, Appium) | API, Web & Mobile Testing</h3>
 
 <p align="center">
-  <a href="mailto:ahmad.yahea@gmail.com"><img src="https://img.shields.io/badge/Email-ahmad.yahea@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://linkedin.com/in/ahmad-yahea-7a061364/"><img src="https://img.shields.io/badge/LinkedIn-ahmad--yahea-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
 
-## 👋 About Me
+## About me
 
-I'm a Software QA Engineer with 3+ years of experience testing APIs, mobile apps, and web platforms across **ed-tech** and **online grocery delivery**. I build and maintain automation suites that run in CI/CD and gate deployments, and I work across the full test lifecycle: reviewing OpenAPI specs, designing test strategy, automating regression, and triaging defects.
+I'm a Software QA Engineer with 3.5 years of experience testing web, API and mobile products in online grocery delivery and ed-tech. I cover quality end to end: test planning, manual and exploratory testing, test automation, and release Go/No-Go decisions.
 
-What I care about most:
+What I care about:
 
-- **Exhaustive edge-case coverage** over checkbox testing: boundaries, negative paths, race conditions, and failure recovery.
-- **Root-cause thinking:** my bug reports include reproduction steps, request/response payloads, environment details, severity, and a root-cause hypothesis.
-- **User impact:** before QA, I spent years in customer operations and team leadership, which shapes how I prioritize defects by what real users feel.
-- **Asking the bigger question:** not only "does it work?" but "does it solve the right problem?"
+- **Edge cases over checkbox testing:** boundaries, negative paths, concurrency and failure recovery.
+- **Clear bug reports:** reproduction steps, request/response evidence, environment details and severity.
+- **User impact:** years in customer operations and team leadership shape how I prioritize defects.
 
-## 🧰 Skills & Tech Stack
+## Skills and tools
 
-**API & Protocols**
+**Test automation**
+
+![Playwright](https://img.shields.io/badge/Playwright_(TypeScript)-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium_Flutter_Driver_(Java)-662D91?style=flat&logo=appium&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+**API testing**
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Newman](https://img.shields.io/badge/Newman_CLI-FF6C37?style=flat&logo=postman&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat&logo=openapiinitiative&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat&logo=socketdotio&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-005571?style=flat)
 ![OAuth2](https://img.shields.io/badge/OAuth2-3C873A?style=flat)
-![3DS/SCA](https://img.shields.io/badge/3DS_/_SCA-1A1F71?style=flat)
 
-**Test Automation & Performance**
+**Performance, security and accessibility**
 
-![Appium](https://img.shields.io/badge/Appium_Flutter_Driver-662D91?style=flat&logo=appium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat&logo=apachejmeter&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat&logo=lighthouse&logoColor=white)
+![axe](https://img.shields.io/badge/axe_(WCAG_2.2_AA)-663399?style=flat)
 
 **Mobile**
 
@@ -45,39 +48,31 @@ What I care about most:
 ![Xcode](https://img.shields.io/badge/Xcode_Instruments-147EFB?style=flat&logo=xcode&logoColor=white)
 ![ADB](https://img.shields.io/badge/Android_ADB-3DDC84?style=flat&logo=androidstudio&logoColor=white)
 
-**Languages**
+**Languages and tools**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-
-**Tools & Practices**
-
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile_/_Scrum-0052CC?style=flat)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
 
-**Testing Types:** Functional · Regression · Integration · Security · Performance · Boundary · Negative · Exploratory · UAT
+**Learning:** ISTQB Foundation Level (CTFL) preparation course completed; exam pending.
 
-**Certification:** ISTQB Certified Tester, Foundation Level (CTFL)
+## What I work on
 
-## 🔍 What I Work On
+### Online grocery delivery platform
+- End-to-end QA for the customer web app and the operations admin portal, from test planning to Go/No-Go release reports.
+- Playwright + TypeScript regression suite (API checks, UI flows, full customer journeys) running in GitHub Actions.
+- Postman/Newman collections for API regression, validation, boundary and rate-limit testing; Stripe payment testing including 3DS.
+- Load, spike and soak testing with k6 and JMeter; security checks and accessibility testing with axe.
 
-### Payments & Delivery Platform QA:
-- Postman collections for checkout, tokenization, 3DS challenge-response, and SCA flows across 30+ endpoints, using pre-request auth scripts, variable chaining, and layered assertions. Newman runs in CI/CD as a regression gate.
-- Validation of the delivery state machine (order → dispatch → fulfillment → cancellation, including reversal paths); boundary and negative testing exposed concurrent slot-booking race conditions.
-- OpenAPI review against live behavior: undocumented error codes, missing validation rules, and spec-vs-implementation drift.
+### Ed-tech platform and Flutter app
+- Mobile end-to-end automation framework with Appium Flutter Driver, plus a local CI pipeline on physical devices.
+- Playwright + TypeScript deploy-gate suite for the website, including Arabic RTL coverage.
+- Postman/Newman suites for GraphQL APIs covering OAuth2, token handling and role-based access.
 
-### Mobile & API Automation: 
-- Designed the mobile E2E framework for a Flutter app using **Appium Flutter Driver**, chosen after evaluating Flutter Integration Tests and Patrol, so test authorship stays with QA.
-- **Two-layer architecture:** Appium for UI scenarios (25 prioritized test cases) and Postman/Newman for data-integrity rules the UI can't trigger (duplicate email rejection, age-gate boundaries, phone format validation).
-- Postman/Newman regression suite for GraphQL and web APIs covering OAuth2, token refresh/expiry, role-based access, and more. It runs on every CI push and gates every deployment.
-- VoIP and WebSocket resilience testing under throttled bandwidth, packet loss, and sudden disconnection.
-- Mobile crash and performance analysis with Xcode Instruments and Android ADB across 12+ device/OS configurations.
-
-> Employer projects are proprietary, so the code isn't public. The summaries above describe the approach and scope.
+> Employer projects are proprietary, so their code isn't public. The summaries above describe the approach and scope. The public repos below are personal samples.
